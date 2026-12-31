@@ -78,3 +78,10 @@ The `.env` file is excluded from Git using `.gitignore`. Never upload or share y
 Govindu Gari Poojitha
 
 B.Tech CSE Student
+
+## 🚀 Live Demo
+
+Try the application here:
+
+👉 https://ai-study-assistant-ezxne6svfyrn4wmun37874.streamlit.app/
+
